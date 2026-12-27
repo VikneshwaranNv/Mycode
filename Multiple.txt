@@ -1,0 +1,25 @@
+interface Engine {
+    void startEngine();
+}
+
+interface GPS {
+    void navigate();
+}
+
+class SmartCar implements Engine, GPS {
+    public void startEngine() {
+        System.out.println("Engine started");
+    }
+
+    public void navigate() {
+        System.out.println("Navigating to destination");
+    }
+}
+
+public class Multiple {
+    public static void main(String[] args) {
+        SmartCar myCar = new SmartCar();
+        myCar.startEngine();
+        myCar.navigate();
+    }
+}
